@@ -1,0 +1,24 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #d443f8;
+  color: rgb(255, 255, 255);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 2px;
+  padding: 13rem;
+  border: 100px solid rgb(255, 255, 255);
+  border-radius: 100rem;
+  box-shadow: 0 0 10em white;
+}
+
+
+#clock {
+  font-size: 4em;
+  text-align: center;
+  background: #44254b;
+  padding: 20px 40px;
+  border-radius: 3em;
+  box-shadow: 0 0 10rem rgb(255, 255, 255);
+}
